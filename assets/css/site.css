@@ -376,3 +376,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav-group:hover .nav-menu,.nav-group:focus-within .nav-menu{display:block}
 .mobile-nav a.sub{padding:.55rem 1rem .55rem 2rem;font-weight:400;color:var(--ink-2)}
 @media (min-width:880px) and (max-width:1080px){.nav a{padding:.5rem .7rem;font-size:.92rem}}
+
+/* pear bullets, from the logo mark */
+:root{--pear:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='129 3.5 14 20'%3E%3Cpath d='M132.44 11.31A3.24 3.24 0 0 1 138.56 11.31L140.61 17.27A5.4 5.4 0 1 1 130.39 17.27Z' fill='%23C2410C'/%3E%3Cpath d='M135.86 9.84L136.76 5.52' stroke='%23C2410C' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M136.58 6.78A4.16 4.16 0 0 1 142.23 4.94A4.16 4.16 0 0 1 136.58 6.78Z' fill='%233A2A1E'/%3E%3C/svg%3E")}
+.ticks li::before{width:9px;height:13px;margin-top:.32rem;border-radius:0;border:0;box-shadow:none;background:var(--pear) center/contain no-repeat}
+.chip .dot{width:8px;height:11px;border-radius:0;background:var(--pear) center/contain no-repeat}
