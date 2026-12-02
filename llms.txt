@@ -6,10 +6,10 @@ Pari works with local service businesses in Iowa and the metro areas of neighbor
 
 ## Pages
 - [Home](https://parileads.com/): the goal, the four methods, the five steps to get started, areas served
-- [Meta ads](https://parileads.com/meta-ads/): account and tracking setup, campaign structure, ad design, landing pages, weekly reporting
-- [Social media](https://parileads.com/social-media/): day-to-day management of Facebook and Instagram, posting schedule, same-day message handling
-- [Cold email](https://parileads.com/cold-email/): campaigns written and sent in the client's name at volumes up to and beyond 1,000 a week, list building, deliverability, reply handling
-- [Funnels and strategy](https://parileads.com/funnels-strategy/): sales funnels, automated lead handling and follow-ups for local businesses, ecommerce, tech startups and apps
+- [Meta ads](https://parileads.com/lead-generation/meta-ads/): account and tracking setup, campaign structure, ad design, landing pages, weekly reporting
+- [Social media](https://parileads.com/marketing/social-media/): day-to-day management of Facebook and Instagram, posting schedule, same-day message handling
+- [Cold email](https://parileads.com/lead-generation/cold-email/): campaigns written and sent in the client's name at volumes up to and beyond 1,000 a week, list building, deliverability, reply handling
+- [Funnels and strategy](https://parileads.com/marketing/funnels-strategy/): sales funnels, automated lead handling and follow-ups for local businesses, ecommerce, tech startups and apps
 - [Areas we serve](https://parileads.com/areas-we-serve/): Iowa cities, neighboring-state metro areas, Silicon Valley and the Bay Area, online nationwide
 - [About](https://parileads.com/about/): Lee Thompson, background and commitments
 - [FAQ](https://parileads.com/faq/): qualified leads, ad spend, cold email rules, timelines, ownership, pricing approach

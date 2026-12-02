@@ -51,10 +51,20 @@
     <div class="bar">
       <a class="brand" href="/" aria-label="Pari home"><svg viewBox="0 -4 148 98" class="wordmark" aria-hidden="true" focusable="false"><path d="M6.5 30V90M22 34.5A15.5 15.5 0 1 1 22 65.5A15.5 15.5 0 1 1 22 34.5ZM72 34.5A15.5 15.5 0 1 1 72 65.5A15.5 15.5 0 1 1 72 34.5ZM87.5 30V70M106.5 30V70M106.5 52.25A15.5 15.5 0 0 1 122 34.5M135.5 30V70" fill="none" stroke="currentColor" stroke-width="9"/><path d="M132.44 11.31A3.24 3.24 0 0 1 138.56 11.31L140.61 17.27A5.4 5.4 0 1 1 130.39 17.27Z" fill="var(--orange)"/><path d="M135.86 9.84L136.76 5.52" stroke="var(--orange)" stroke-width="1.8" stroke-linecap="round"/><path d="M136.58 6.78A4.16 4.16 0 0 1 142.23 4.94A4.16 4.16 0 0 1 136.58 6.78Z" fill="currentColor"/></svg></a>
       <nav class="nav" aria-label="Primary">
-        <a href="/meta-ads/">Meta ads</a>
-        <a href="/social-media/">Social media</a>
-        <a href="/cold-email/">Cold email</a>
-        <a href="/funnels-strategy/">Funnels</a>
+        <div class="nav-group">
+          <a href="/lead-generation/">Lead generation <span class="caret" aria-hidden="true"></span></a>
+          <div class="nav-menu">
+            <a href="/lead-generation/cold-email/">Cold email</a>
+            <a href="/lead-generation/meta-ads/">Meta ads</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <a href="/marketing/">Marketing <span class="caret" aria-hidden="true"></span></a>
+          <div class="nav-menu">
+            <a href="/marketing/social-media/">Social media</a>
+            <a href="/marketing/funnels-strategy/">Funnels</a>
+          </div>
+        </div>
         <a href="/areas-we-serve/">Areas</a>
         <a href="/about/">About</a>
       </nav>
@@ -62,10 +72,12 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span></button>
     </div>
     <div id="mobile-nav" class="mobile-nav" data-open="false">
-      <a href="/meta-ads/">Meta ads</a>
-      <a href="/social-media/">Social media</a>
-      <a href="/cold-email/">Cold email</a>
-      <a href="/funnels-strategy/">Funnels</a>
+      <a href="/lead-generation/">Lead generation</a>
+      <a class="sub" href="/lead-generation/cold-email/">Cold email</a>
+      <a class="sub" href="/lead-generation/meta-ads/">Meta ads</a>
+      <a href="/marketing/">Marketing</a>
+      <a class="sub" href="/marketing/social-media/">Social media</a>
+      <a class="sub" href="/marketing/funnels-strategy/">Funnels</a>
       <a href="/areas-we-serve/">Areas</a>
       <a href="/about/">About</a>
       <a href="/faq/">FAQ</a>
@@ -144,10 +156,10 @@
         </div>
         <div>
           <ol class="order">
-            <li><div><b><a href="/meta-ads/">Meta ads</a></b><span>We set up and manage your profiles, design and run your advertising, and design and run a landing page that takes leads from your ads to your messages.</span></div></li>
-            <li><div><b><a href="/social-media/">Social media</a></b><span>This complements the first. We run your socials day to day, using the best content split and online presence for your type of business.</span></div></li>
-            <li><div><b><a href="/cold-email/">Cold email</a></b><span>Campaigns run for you. We write and send emails in your name at volumes up to and beyond 1,000 per week, all targeted at a specific, optimized ideal customer profile.</span></div></li>
-            <li><div><b><a href="/funnels-strategy/">Funnels and lead handling</a></b><span>This is how we convert and close. We create sales funnels, automated lead handling, and any other forms and follow-ups that maximize the chance a lead turns into a customer.</span></div></li>
+            <li><div><b><a href="/lead-generation/meta-ads/">Meta ads</a></b><span>We set up and manage your profiles, design and run your advertising, and design and run a landing page that takes leads from your ads to your messages.</span></div></li>
+            <li><div><b><a href="/marketing/social-media/">Social media</a></b><span>This complements the first. We run your socials day to day, using the best content split and online presence for your type of business.</span></div></li>
+            <li><div><b><a href="/lead-generation/cold-email/">Cold email</a></b><span>Campaigns run for you. We write and send emails in your name at volumes up to and beyond 1,000 per week, all targeted at a specific, optimized ideal customer profile.</span></div></li>
+            <li><div><b><a href="/marketing/funnels-strategy/">Funnels and lead handling</a></b><span>This is how we convert and close. We create sales funnels, automated lead handling, and any other forms and follow-ups that maximize the chance a lead turns into a customer.</span></div></li>
           </ol>
         </div>
       </div>
@@ -271,27 +283,24 @@
           </address>
         </div>
         <div>
-          <h4>Services</h4>
+          <h4>Lead generation</h4>
           <ul>
-            <li><a href="/meta-ads/">Meta ads</a></li>
-            <li><a href="/social-media/">Social media</a></li>
-            <li><a href="/cold-email/">Cold email</a></li>
-            <li><a href="/funnels-strategy/">Funnels &amp; strategy</a></li>
+            <li><a href="/lead-generation/cold-email/">Cold email</a></li>
+            <li><a href="/lead-generation/meta-ads/">Meta ads</a></li>
           </ul>
         </div>
         <div>
-          <h4>Areas we serve</h4>
+          <h4>Marketing</h4>
           <ul>
-            <li><a href="/areas-we-serve/#iowa">Iowa</a></li>
-            <li><a href="/areas-we-serve/#neighboring-states">Neighboring states</a></li>
-            <li><a href="/areas-we-serve/#bay-area">Silicon Valley &amp; Bay Area</a></li>
-            <li><a href="/areas-we-serve/#online">Online, nationwide</a></li>
+            <li><a href="/marketing/social-media/">Social media</a></li>
+            <li><a href="/marketing/funnels-strategy/">Funnels &amp; strategy</a></li>
           </ul>
         </div>
         <div>
           <h4>Company</h4>
           <ul>
             <li><a href="/about/">About Lee</a></li>
+            <li><a href="/areas-we-serve/">Areas we serve</a></li>
             <li><a href="/faq/">FAQ</a></li>
             <li><a href="/contact/">Contact</a></li>
             <li><a href="/privacy-policy/">Privacy policy</a></li>
