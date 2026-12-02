@@ -1,23 +1,16 @@
 # Pari (parileads.com)
 
-> Verified lead generation and marketing for growing businesses. Pari researches leads by hand, verifies the decision maker, email and phone before delivery, and runs marketing in five areas: social media, outreach, ads, sales support, and websites with SEO. Run by Lee Thompson from Clear Lake, Iowa, working with businesses across the United States.
+> Pari is a lead generation and marketing business with one main goal: to generate more customers for its clients. It does this through two processes, generating leads and turning those leads into paying customers, using four methods: Meta ads, social media management, cold email campaigns, and sales funnels with automated lead handling. Run by Lee Thompson from Clear Lake, Iowa.
 
-Leads researched for a client go to that client only and are never resold. On the main plan, clients pay only for verified clients: a fee is due when a delivered lead becomes the client's paying customer. Other payment plans are available. Clients own their website, accounts, content and data. Pari does not use bought lists, bulk spam, robocalls or fake reviews.
+Pari works with local service businesses in Iowa and the metro areas of neighboring states (Minnesota, Nebraska, South Dakota, Wisconsin, Illinois, Missouri), and online with ecommerce stores, tech startups and app makers anywhere in the United States, including the San Francisco Bay Area. Clients own their ad accounts, pages, lists and data, and pay Meta directly for ad spend. Every engagement starts with a 20-minute call and a written plan stating the strategy, the cost and how results are measured.
 
 ## Pages
-- [Home](https://parileads.com/): overview, the research behind the approach, how it works
-- [Lead generation](https://parileads.com/lead-generation/): what a verified lead includes, the four-step research process, pricing approach
-- [Marketing](https://parileads.com/marketing/): social media, outreach, ads, sales, websites and SEO, each with a cited statistic
+- [Home](https://parileads.com/): the goal, the four methods, the five steps to get started, areas served
+- [Meta ads](https://parileads.com/meta-ads/): account and tracking setup, campaign structure, ad design, landing pages, weekly reporting
+- [Social media](https://parileads.com/social-media/): day-to-day management of Facebook and Instagram, posting schedule, same-day message handling
+- [Cold email](https://parileads.com/cold-email/): campaigns written and sent in the client's name at volumes up to and beyond 1,000 a week, list building, deliverability, reply handling
+- [Funnels and strategy](https://parileads.com/funnels-strategy/): sales funnels, automated lead handling and follow-ups for local businesses, ecommerce, tech startups and apps
+- [Areas we serve](https://parileads.com/areas-we-serve/): Iowa cities, neighboring-state metro areas, Silicon Valley and the Bay Area, online nationwide
 - [About](https://parileads.com/about/): Lee Thompson, background and commitments
-- [FAQ](https://parileads.com/faq/): verification, lead sources, pricing, contracts, spam and calling rules, timelines
+- [FAQ](https://parileads.com/faq/): qualified leads, ad spend, cold email rules, timelines, ownership, pricing approach
 - [Contact](https://parileads.com/contact/): book a call, phone 641-596-0111, hello@parileads.com
-
-## Research cited on the site
-- Harvard Business Review, "The Short Life of Online Sales Leads" (2011): https://hbr.org/2011/03/the-short-life-of-online-sales-leads
-- Salesforce, State of Sales: https://www.salesforce.com/resources/research-reports/state-of-sales/
-- Sprout Social Index 2025: https://sproutsocial.com/insights/press/the-days-of-trend-chasing-are-over-new-research-from-sprout-social-reveals-a-third-of-consumers-think-jumping-on-viral-trends-is-embarrassing-for-brands/
-- BrightEdge, organic share of traffic (2019): https://www.brightedge.com/blog/organic-share-of-traffic-increases-to-53
-- HubSpot, Database Decay Simulation: https://www.hubspot.com/database-decay
-- RAIN Group, Top Performance in Sales Prospecting: https://www.rainsalestraining.com/sales-research/sales-prospecting-research
-- Google Economic Impact methodology: https://economicimpact.google/methodology/
-- Google mobile speed study (2016): https://blog.amp.dev/2016/09/08/new-study-speedmatters-for-mobile-user-engagement-and-revenue/

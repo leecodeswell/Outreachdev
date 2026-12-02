@@ -19,18 +19,18 @@ const ORG = {
       "@id": SITE + "/#org",
       "name": "Pari",
       "alternateName": ["Pari Lead Generation & Marketing", "Outreachdev"],
-      "slogan": "Verified leads and marketing for businesses ready to grow.",
+      "slogan": "Qualified leads and marketing for businesses ready to grow.",
       "url": SITE + "/",
       "logo": SITE + "/assets/icons/icon-512.png",
       "image": SITE + "/assets/og-image.jpg",
-      "description": "Hand-researched, verified lead generation and marketing (social media, outreach, ads, sales support, websites and SEO) for growing businesses.",
+      "description": "Pari generates more customers for businesses through Meta ads, social media management, cold email campaigns, and sales funnels with automated lead handling. Based in Clear Lake, Iowa, serving Iowa, neighboring states and online businesses across the United States.",
       "founder": { "@type": "Person", "@id": SITE + "/about/#lee", "name": "Lee Thompson" },
       "telephone": "+1-641-596-0111",
       "email": "hello@parileads.com",
       "address": { "@type": "PostalAddress", "streetAddress": "500 Bedford St.", "addressLocality": "Clear Lake", "addressRegion": "IA", "postalCode": "50428", "addressCountry": "US" },
-      "areaServed": { "@type": "Country", "name": "United States" },
+      "areaServed": [{ "@type": "State", "name": "Iowa" }, { "@type": "State", "name": "Minnesota" }, { "@type": "State", "name": "Nebraska" }, { "@type": "State", "name": "South Dakota" }, { "@type": "State", "name": "Wisconsin" }, { "@type": "State", "name": "Illinois" }, { "@type": "State", "name": "Missouri" }, { "@type": "Country", "name": "United States" }],
       "priceRange": "$$",
-      "knowsAbout": ["lead generation", "B2B lead research", "lead verification", "social media marketing", "cold email deliverability", "Google Ads", "Meta ads", "sales follow-up", "web design", "search engine optimization", "AI search visibility"],
+      "knowsAbout": ["Meta ads", "Facebook advertising", "Instagram advertising", "landing page design", "social media management", "cold email campaigns", "email deliverability", "sales funnels", "lead handling automation", "lead generation", "marketing strategy", "ecommerce marketing", "startup marketing"],
       // TODO morning: add Google Business Profile URL, LinkedIn, Facebook, Instagram, YouTube once created
       "sameAs": ["https://www.facebook.com/profile.php?id=61595957084757", "https://www.instagram.com/parileads/"]
     },
@@ -45,6 +45,31 @@ const ORG = {
   ]
 };
 
+
+const SK = { peaks: [1600, 1066], glass: [1600, 900], wall: [1600, 1066], fogpeak: [1600, 1066] };
+function expand(body) {
+  return body
+    .replace(/\{\{sketch:([a-z]+)(?::([a-z ]*))?(:eager)?\}\}/g, (_, n, cls, eager) => {
+      const [w, h] = SK[n];
+      return `<div class="sketch${cls ? " " + cls : ""}" aria-hidden="true">
+    <img src="/assets/img/${n}-sketch-1600.webp" srcset="/assets/img/${n}-sketch-600.webp 600w, /assets/img/${n}-sketch-1000.webp 1000w, /assets/img/${n}-sketch-1600.webp 1600w" sizes="100vw" alt="" width="${w}" height="${h}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">
+  </div>`;
+    })
+    .replace(/\{\{cta:([^|}]+)\|([^}]+)\}\}/g, (_, h, t) => `<section class="section">
+  ${expand("{{sketch:wall}}")}
+  <div class="wrap">
+    <div class="pane tint cta reveal">
+      <div>
+        <p class="eyebrow">Next step</p>
+        <h2>${h}</h2>
+        <p>${t}</p>
+      </div>
+      <div class="btn-row"><a class="btn btn-light" href="/contact/">Book a call <span class="arrow" aria-hidden="true">→</span></a></div>
+    </div>
+  </div>
+</section>`);
+}
+
 const pagesDir = join(ROOT, "src/pages");
 const urls = [];
 for (const file of readdirSync(pagesDir).filter(f => f.endsWith(".html"))) {
@@ -52,7 +77,7 @@ for (const file of readdirSync(pagesDir).filter(f => f.endsWith(".html"))) {
   const m = raw.match(/^<!--meta\s*([\s\S]*?)-->/);
   if (!m) throw new Error("No meta block in " + file);
   const meta = JSON.parse(m[1]);
-  const body = raw.slice(m[0].length).trim();
+  const body = expand(raw.slice(m[0].length).trim());
   const canonical = SITE + meta.path;
   let html = layout
     .replaceAll("{{title}}", esc(meta.title))
