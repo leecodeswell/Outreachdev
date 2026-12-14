@@ -151,7 +151,7 @@ they answer their phones.
   contractors: 7:45 to 9:30 a.m. (before they leave for the site) and 3:30 to 5:30 p.m. Minnesota's
   state rule is stricter, 9 a.m. to 9 p.m., so Minnesota calls start at 9.
 - **Caller ID** must be accurate and must display a number that can be called back. Use the real
-  business line (641-596-0111 or a dedicated business number on Google Voice / OpenPhone registered
+  business line ([business phone] or a dedicated business number on Google Voice / OpenPhone registered
   to the business name).
 - **Identify yourself** in the first sentence: name, business, why you're calling.
 - A November 25, 2026 FCC order changes consent-revocation handling. It is aimed at
@@ -244,7 +244,7 @@ punish one-way broadcasts.
 6. Start warm-up service on the sending mailboxes. Mark the calendar: first cold send no earlier than
    November 26.
 7. National DNC Registry: create the account, get the SAN, download the first area codes.
-8. Business phone line for calling (or confirm 641-596-0111 is the one), caller ID name set.
+8. Business phone line for calling (or confirm [business phone] is the one), caller ID name set.
 9. Social accounts created from the new email, profiles completed, first posts scheduled.
 10. Create the suppression list and the call log spreadsheet. Add every October contact to the
     suppression list with date and channel.

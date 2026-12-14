@@ -13,7 +13,7 @@ email, accounts and the outreach setup.
 - Two separate Google Workspace accounts, one per domain. If cold email ever gets the sending
   account suspended, your main outreachdev.dev email is not affected.
 - Warm-up by hand (no paid warm-up service). First cold email no earlier than **November 26**.
-- Keep 641-596-0111 as the calling line for now.
+- Keep [business phone] as the calling line for now.
 
 Rough cost: about $17/month for the two mailboxes plus about $11 for the domain's first year.
 
@@ -86,7 +86,7 @@ Your new address can receive verification codes after Part 2, so this part has t
 2. Add your business: name **Pari**, category **Marketing agency**.
 3. "Add a location customers can visit?" → **No** (this keeps your home address private and makes
    you a service-area business).
-4. Service area: start with your county and nearby cities. Phone 641-596-0111, website
+4. Service area: start with your county and nearby cities. Phone [business phone], website
    https://outreachdev.dev.
 5. Do the verification Google asks for (often a short video). If it says verification comes later,
    that's fine. Stop after that. I'll fill in the description, services and hours.
@@ -131,7 +131,7 @@ Your new address can receive verification codes after Part 2, so this part has t
 4. Submit and note your **SAN** (Subscription Account Number) somewhere safe. Stop there.
 
 ### 13. Phone line
-- Keeping 641-596-0111: check your carrier's app or website for a **Caller ID name** setting and
+- Keeping [business phone]: check your carrier's app or website for a **Caller ID name** setting and
   set it to **Pari**. Many carriers don't offer this on personal lines. If yours doesn't, it can
   wait.
 - If you'd rather have a separate business line, that's a $15 to $19/month service such as Quo.
